@@ -1,5 +1,5 @@
 Welcome to the PhotoLogic wiki!
-
+![](https://github.com/binglebin/PhotoLogic/blob/master/ppt/%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C4.PNG)
 https://play.google.com/store/apps/details?id=com.JungleBin.PhotoLojic
 
 # 1. Description
