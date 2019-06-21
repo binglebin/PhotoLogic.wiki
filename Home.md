@@ -46,3 +46,7 @@ Make 2D array with 0 or 1, if grater then average pixel value 1, else 0.
 Im, Chaebin
 - Github : https://github.com/binglebin
 - e-mail : cccb0805@gmail.com
+
+Choi, Jungmin
+- Github : https://github.com/cjungm
+- e-mail : candy7manner@gmail.com
